@@ -13,7 +13,7 @@ module.exports = [
       "O processamento e os índices ficam no computador. A aplicação oferece busca facial e visual; o código de ranking separa as regras de busca dos adaptadores de modelos e armazenamento.",
     limit:
       "A pontuação representa semelhança, não certeza de identidade. A fusão facial + global é experimental. Uma demonstração pública deve usar imagens autorizadas, sem fotografias de crianças.",
-    repo: "Projeto_de_Pesquisa",
+    repo: "Fotuni",
     kind: "Pesquisa individual",
   },
   {
@@ -31,10 +31,10 @@ module.exports = [
     limit:
       "É um projeto em equipe. As contribuições são apresentadas por componente e não como autoria integral do sistema. A execução depende da API, do banco e das configurações externas.",
     repo: "Caderneta",
+    repoLabel: "Frontend Flutter Web",
     links: [
-      { label: "Frontend Flutter Web", url: "https://github.com/Artur-Duarte17/Caderneta" },
       { label: "API Java / Spring Boot", url: "https://github.com/EduardoBR2003/api-caderneta" },
-      { label: "Projeto integrador", url: "https://github.com/LuisHRodrigues/Projeto_Final_Caderneta" },
+      { label: "Projeto integrador oficial", url: "https://github.com/LuisHRodrigues/Projeto_Final_Caderneta" },
     ],
     kind: "Projeto em equipe",
   },
@@ -74,9 +74,8 @@ module.exports = [
     limit:
       "O projeto tem escopo acadêmico. A presença de testes no repositório não equivale a validação de produção; os testes da API não foram executados na preparação deste portfólio.",
     repo: "MovelControl",
-    links: [
-      { label: "Repositório original da equipe", url: "https://github.com/jorgearaujor/MovelControl" },
-    ],
+    repoUrl: "https://github.com/jorgearaujor/MovelControl",
+    repoLabel: "Repositório original da equipe",
     kind: "Projeto em equipe",
   },
   {
@@ -94,7 +93,10 @@ module.exports = [
     limit:
       "Projeto em desenvolvimento, com frontend e backend em repositórios privados. A autenticação Google e a publicação pública dependem de configuração externa.",
     repo: "entre-vizinhos-app",
-    links: [],
+    repoLabel: "Frontend Flutter (privado)",
+    links: [
+      { label: "Backend Java / Spring Boot (privado)", url: "https://github.com/Artur-Duarte17/entre-vizinhos-backend" },
+    ],
     kind: "Projeto individual em desenvolvimento",
   },
   {
@@ -238,9 +240,10 @@ module.exports = [
     limit:
       "Protótipo acadêmico em equipe. Não deve ser confundido com a versão atual do Entre Vizinhos, que está em desenvolvimento em repositórios privados.",
     repo: "Entre_Vizinhos",
+    repoUrl: "https://github.com/guilhex/Entre_Vizinhos",
+    repoLabel: "Implementação Android / Kotlin",
     links: [
       { label: "Protótipo Figma", url: "https://www.figma.com/design/Q9qeYTDcrH4RfiEUpSijve/Prototipo-Mobile-Entre-Vizinhos" },
-      { label: "Implementação Android / Kotlin", url: "https://github.com/guilhex/Entre_Vizinhos" },
     ],
     kind: "Protótipo acadêmico em equipe",
   },
