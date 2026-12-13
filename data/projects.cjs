@@ -25,12 +25,17 @@ module.exports = [
     problem:
       "Organizar o acompanhamento de vendas a prazo e pagamentos, com acessos diferentes para operação e consulta pelo cliente.",
     contribution:
-      "Frontend e gestão do projeto com Scrum. O backend faz parte do trabalho em equipe e não é apresentado como autoria minha.",
+      "Desenvolvimento do frontend Flutter Web e contribuições registradas na API Java/Spring Boot e no repositório integrador, em colaboração com a equipe.",
     decision:
-      "Interface integrada à API, com sessão, navegação por perfil e estados de carregamento e erro. O frontend atual está escrito em Flutter Web.",
+      "O frontend Flutter Web consome a API REST; o backend Java/Spring Boot concentra regras de negócio e persistência. O repositório integrador reúne execução, testes e documentação operacional.",
     limit:
-      "O sistema completo depende do backend e do banco de dados. A ilustração conceitual representa a ideia da interface; não é uma captura do produto.",
+      "É um projeto em equipe. As contribuições são apresentadas por componente e não como autoria integral do sistema. A execução depende da API, do banco e das configurações externas.",
     repo: "Caderneta",
+    links: [
+      { label: "Frontend Flutter Web", url: "https://github.com/Artur-Duarte17/Caderneta" },
+      { label: "API Java / Spring Boot", url: "https://github.com/EduardoBR2003/api-caderneta" },
+      { label: "Projeto integrador", url: "https://github.com/LuisHRodrigues/Projeto_Final_Caderneta" },
+    ],
     kind: "Projeto em equipe",
   },
   {
@@ -46,8 +51,12 @@ module.exports = [
     decision:
       "gRPC no fluxo de reserva de vagas, Feign em consultas e RabbitMQ para eventos. O serviço de matrícula tenta compensar a reserva se a gravação local falhar.",
     limit:
-      "Projeto acadêmico. A publicação de eventos é best-effort e não deve ser descrita como entrega garantida. Os vários repositórios de serviços compõem um único projeto.",
-    repo: "sd_academico_docs",
+      "Projeto acadêmico em equipe. Os serviços continuam em repositórios Git separados e são reunidos pelo repositório centralizador com submódulos; a migração para monorepo permanece pendente. A publicação de eventos é best-effort.",
+    repo: "Micro-Servicos-de-Sistema-academico",
+    links: [
+      { label: "Repositório central", url: "https://github.com/Artur-Duarte17/Micro-Servicos-de-Sistema-academico" },
+      { label: "Documentação e execução", url: "https://github.com/Artur-Duarte17/sd_academico_docs" },
+    ],
     kind: "Projeto em equipe",
   },
   {
@@ -65,24 +74,28 @@ module.exports = [
     limit:
       "O projeto tem escopo acadêmico. A presença de testes no repositório não equivale a validação de produção; os testes da API não foram executados na preparação deste portfólio.",
     repo: "MovelControl",
+    links: [
+      { label: "Repositório original da equipe", url: "https://github.com/jorgearaujor/MovelControl" },
+    ],
     kind: "Projeto em equipe",
   },
   {
     id: "vizinhos",
     name: "Entre Vizinhos",
     category: "Mobile",
-    tech: ["Kotlin", "Android", "Firebase"],
-    summary: "Marketplace local para conectar compradores e vendedores.",
+    tech: ["Flutter", "Dart", "Java", "Spring Boot", "PostgreSQL"],
+    summary: "Aplicação comunitária com frontend Flutter e API Java.",
     problem:
-      "Centralizar ofertas de produtos e serviços locais que ficam dispersas em grupos de mensagens.",
+      "Reunir produtos, imóveis e promoções da comunidade em uma aplicação, em vez de manter as ofertas dispersas em grupos de mensagens.",
     contribution:
-      "Planejamento, requisitos e camada de dados/autenticação, conforme os registros profissionais fornecidos.",
+      "Desenvolvimento da versão atual do produto, com frontend Flutter e API Java/Spring Boot. Esta implementação é distinta do protótipo Android anterior.",
     decision:
-      "Aplicativo Android com autenticação Firebase e dados no Firestore. O repositório descreve feed, categorias e gerenciamento de anúncios.",
+      "A API centraliza regras de negócio, permissões, anúncios, imagens e persistência; o aplicativo Flutter apresenta o catálogo, a publicação e a interação.",
     limit:
-      "Há funcionalidades e validações pendentes registradas no README. É apresentado como projeto em desenvolvimento.",
-    repo: "Entre_Vizinhos",
-    kind: "Projeto acadêmico em equipe",
+      "Projeto em desenvolvimento, com frontend e backend em repositórios privados. A autenticação Google e a publicação pública dependem de configuração externa.",
+    repo: "entre-vizinhos-app",
+    links: [],
+    kind: "Projeto individual em desenvolvimento",
   },
   {
     id: "macauba",
@@ -187,65 +200,48 @@ module.exports = [
     kind: "Atividade acadêmica",
   },
   {
-    id: "flutter",
-    name: "Calculadora em Flutter",
-    category: "Mobile",
-    tech: ["Flutter", "Dart"],
-    summary: "Exercício de interface e lógica de uma calculadora.",
-    problem: "Praticar composição de interface e tratamento de operações.",
-    contribution: "Exercício de aprendizagem em Flutter.",
-    decision:
-      "Interface e lógica de interação reunidas em uma aplicação pequena.",
-    limit:
-      "O README ainda é o padrão do projeto. É um trabalho complementar, apresentado como exercício.",
-    repo: "calculadora_em_flutter",
-    kind: "Exercício",
-  },
-  {
-    id: "android",
-    name: "Exercícios Android",
-    category: "Mobile",
-    tech: ["Kotlin", "Android"],
-    summary: "Atividades de programação para dispositivos móveis.",
+    id: "atividades",
+    name: "Atividades acadêmicas",
+    category: "Fundamentos",
+    tech: ["Flutter", "Dart", "Kotlin", "Android", "HTML", "Bootstrap", "Publish / Subscribe"],
+    summary: "Coleção de exercícios de desenvolvimento mobile, web e comunicação.",
     problem:
-      "Praticar os fundamentos de desenvolvimento de aplicações Android.",
+      "Reunir pequenos exercícios de diferentes disciplinas em uma única entrada do portfólio, sem apresentá-los como produtos completos.",
     contribution:
-      "Atividades acadêmicas registradas nos repositórios ProvaPDM_ADM e Estadoscombandeira.",
+      "Atividades acadêmicas em Flutter, Kotlin/Android, HTML/Bootstrap e no padrão Publish/Subscribe. Cada repositório mantém seu código original.",
     decision:
-      "Projetos pequenos voltados ao aprendizado e à avaliação da disciplina.",
+      "Os exercícios são agrupados para facilitar a navegação do portfólio, preservando os repositórios de origem e seus históricos independentes.",
     limit:
-      "A documentação disponível é breve. Não são apresentados como produtos completos.",
-    repo: "ProvaPDM_ADM",
-    kind: "Atividades acadêmicas",
+      "São atividades de aprendizagem com escopo e documentação variados, não aplicações prontas para produção.",
+    repo: "calculadora_em_flutter",
+    links: [
+      { label: "Calculadora Flutter", url: "https://github.com/Artur-Duarte17/calculadora_em_flutter" },
+      { label: "Atividade Android — PDM", url: "https://github.com/Artur-Duarte17/ProvaPDM_ADM" },
+      { label: "Atividade Android — bandeiras", url: "https://github.com/Artur-Duarte17/Estadoscombandeira" },
+      { label: "Estudos de Bootstrap", url: "https://github.com/Artur-Duarte17/Curso-Bootstrap" },
+      { label: "Publish / Subscribe", url: "https://github.com/Artur-Duarte17/PublishSubscirbe" },
+    ],
+    kind: "Grupo de atividades acadêmicas",
   },
   {
-    id: "bootstrap",
-    name: "Estudos de Bootstrap",
-    category: "Fundamentos",
-    tech: ["HTML", "Bootstrap"],
-    summary: "Experimentos com grids, containers e breakpoints.",
-    problem: "Entender a organização de layouts responsivos.",
-    contribution: "Exercícios de fundamentos do frontend.",
-    decision:
-      "Páginas pequenas para explorar o sistema de grid e os pontos de quebra.",
-    limit: "Repositório de estudo com documentação limitada.",
-    repo: "Curso-Bootstrap",
-    kind: "Exercícios",
-  },
-  {
-    id: "pubsub",
-    name: "Publish / Subscribe",
-    category: "Fundamentos",
-    tech: ["Sistemas distribuídos"],
-    summary: "Atividade complementar sobre publicação e assinatura.",
+    id: "vizinhos-prototipo",
+    name: "Protótipo Entre Vizinhos",
+    category: "Mobile",
+    tech: ["Figma", "Kotlin", "Android", "Firebase"],
+    summary: "Concepção visual e implementação Android inicial do marketplace local.",
     problem:
-      "Explorar o padrão de comunicação entre publicadores e assinantes.",
-    contribution: "Atividade de estudo registrada no GitHub.",
+      "Explorar uma solução local para divulgar produtos e serviços da comunidade e centralizar ofertas que ficavam dispersas em grupos de mensagens.",
+    contribution:
+      "Participação na concepção do protótipo visual e na implementação Android em Kotlin, em trabalho de equipe.",
     decision:
-      "O repositório é mantido como referência de aprendizagem. O Sistema Acadêmico é o caso mais desenvolvido de mensageria neste portfólio.",
+      "O Figma documenta a proposta visual; a implementação Android utiliza Kotlin, arquitetura MVVM e serviços Firebase. Esta é a versão inicial, anterior à aplicação atual em Flutter e Java.",
     limit:
-      "A documentação não detalha o funcionamento. O cartão aponta para o código sem atribuir resultados não verificados.",
-    repo: "PublishSubscirbe",
-    kind: "Atividade acadêmica",
+      "Protótipo acadêmico em equipe. Não deve ser confundido com a versão atual do Entre Vizinhos, que está em desenvolvimento em repositórios privados.",
+    repo: "Entre_Vizinhos",
+    links: [
+      { label: "Protótipo Figma", url: "https://www.figma.com/design/Q9qeYTDcrH4RfiEUpSijve/Prototipo-Mobile-Entre-Vizinhos" },
+      { label: "Implementação Android / Kotlin", url: "https://github.com/guilhex/Entre_Vizinhos" },
+    ],
+    kind: "Protótipo acadêmico em equipe",
   },
 ];
