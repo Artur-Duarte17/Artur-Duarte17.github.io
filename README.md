@@ -27,7 +27,7 @@ npm run preview
 | `assets/js/catalog.js` | Busca, filtros, detalhes, modal e cópia do email |
 | `assets/js/motion.js` | Hero, cena Conexões, scroll e controle de movimento |
 | `assets/vendor/` | GSAP e ScrollTrigger 3.13.0, avisos preservados |
-| `data/projects.cjs` | Dados dos 15 projetos/grupos do catálogo |
+| `data/projects.cjs` | Dados dos 13 projetos/grupos do catálogo |
 | `scripts/` | Geração, verificações, build seletivo e servidor local |
 | `docs/` | Escopo, decisões, validação e proveniência |
 
